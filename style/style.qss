@@ -1,0 +1,124 @@
+QMainWindow, QWidget#centralWidget {
+    background-color: #F0F4FA;
+}
+
+/* ── Sidebar ── */
+QWidget#sidebar {
+    background-color: #1B2A4A;
+    border-right: 1px solid #253D6A;
+}
+QLabel#appTitle {
+    color: #FFFFFF;
+    font-size: 17px;
+    font-weight: bold;
+    padding: 18px 16px 4px 16px;
+}
+QLabel#appSubtitle {
+    color: #7FA3CF;
+    font-size: 10px;
+    padding: 0 16px 20px 16px;
+}
+QLabel#sideLabel {
+    color: #A8C3E0;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    padding: 12px 16px 4px 16px;
+}
+QComboBox {
+    background-color: #253D6A;
+    color: #E8F0FB;
+    border: 1px solid #3A5A8C;
+    border-radius: 6px;
+    padding: 6px 10px;
+    font-size: 12px;
+    margin: 2px 12px;
+}
+QComboBox::drop-down { border: none; width: 20px; }
+QComboBox QAbstractItemView {
+    background-color: #253D6A;
+    color: #E8F0FB;
+    selection-background-color: #3A6EA5;
+}
+
+/* ── Tombol ── */
+QPushButton#btnRefresh {
+    background-color: #3A82C4;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 9px 0;
+    font-size: 12px;
+    font-weight: bold;
+    margin: 6px 12px 2px 12px;
+}
+QPushButton#btnRefresh:hover { background-color: #2D6FA8; }
+QPushButton#btnRefresh:pressed { background-color: #245C90; }
+
+QPushButton#btnExport {
+    background-color: #27A06B;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 9px 0;
+    font-size: 12px;
+    font-weight: bold;
+    margin: 2px 12px 6px 12px;
+}
+QPushButton#btnExport:hover { background-color: #1F8558; }
+QPushButton#btnExport:pressed { background-color: #186844; }
+
+/* ── KPI Card ── */
+QFrame#kpiCard {
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    border: 1px solid #D8E4F0;
+}
+QLabel#kpiValue {
+    font-size: 22px;
+    font-weight: bold;
+    color: #1B2A4A;
+}
+QLabel#kpiLabel {
+    font-size: 10px;
+    color: #7A92AE;
+    font-weight: bold;
+    letter-spacing: 0.8px;
+}
+
+/* ── Tabel ── */
+QTableWidget {
+    background-color: #FFFFFF;
+    border: 1px solid #D8E4F0;
+    border-radius: 8px;
+    gridline-color: #EBF0F8;
+    font-size: 11px;
+    color: #2C3E50;
+}
+QHeaderView::section {
+    background-color: #1B2A4A;
+    color: #BDD0E8;
+    font-weight: bold;
+    font-size: 10px;
+    padding: 8px 6px;
+    border: none;
+    letter-spacing: 0.5px;
+}
+QTableWidget::item:selected {
+    background-color: #D0E4F7;
+    color: #1B2A4A;
+}
+
+/* ── Panel chart ── */
+QFrame#chartPanel {
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    border: 1px solid #D8E4F0;
+}
+
+/* ── Status Bar ── */
+QStatusBar {
+    background-color: #E8EEF8;
+    color: #5A7090;
+    font-size: 11px;
+}
